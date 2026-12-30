@@ -1,0 +1,14 @@
+{
+  "domain": "ems_home_reboot",
+  "name": "ABL eMS Home Neustart",
+  "after_dependencies": ["ems_home"],
+  "codeowners": ["@wallies1969"],
+  "config_flow": true,
+  "documentation": "https://github.com/wallies1969/ems-home-neustart",
+  "integration_type": "service",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/wallies1969/ems-home-neustart/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.0"
+}

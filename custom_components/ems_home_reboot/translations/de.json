@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ABL eMS Home Neustart",
+        "description": "Legt einen Knopf an, der den Energiemanager ABL eMS Home neu startet. Die Anmeldung kommt aus der Integration „ABL eMS Home“."
+      }
+    },
+    "abort": {
+      "already_configured": "Ist bereits eingerichtet.",
+      "ems_home_missing": "Bitte zuerst die Integration „ABL eMS Home“ einrichten."
+    }
+  },
+  "entity": {
+    "button": {
+      "reboot": {
+        "name": "eMS Home Neustart"
+      }
+    }
+  }
+}

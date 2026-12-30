@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ABL eMS Home restart",
+        "description": "Adds a button that restarts the ABL eMS Home energy manager. It uses the sign-in of the \"ABL eMS Home\" integration."
+      }
+    },
+    "abort": {
+      "already_configured": "Already configured.",
+      "ems_home_missing": "Set up the \"ABL eMS Home\" integration first."
+    }
+  },
+  "entity": {
+    "button": {
+      "reboot": {
+        "name": "eMS Home restart"
+      }
+    }
+  }
+}
