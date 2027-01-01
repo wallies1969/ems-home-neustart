@@ -17,5 +17,29 @@
         "name": "eMS Home restart"
       }
     }
+  },
+  "services": {
+    "read_energy": {
+      "name": "Read energy data",
+      "description": "Reads the meter readings stored on the eMS Home.",
+      "fields": {
+        "start": {
+          "name": "From",
+          "description": "Unix time"
+        },
+        "end": {
+          "name": "To",
+          "description": "Unix time"
+        },
+        "source": {
+          "name": "Source",
+          "description": "smart-meter, sensors or groups"
+        },
+        "resolution": {
+          "name": "Resolution",
+          "description": "1 = minute, 2 = 15 minutes, 3 = day"
+        }
+      }
+    }
   }
 }

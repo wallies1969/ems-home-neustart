@@ -1,0 +1,18 @@
+read_energy:
+  fields:
+    start:
+      required: true
+      selector:
+        number: { min: 1400000000, max: 4000000000, mode: box }
+    end:
+      required: true
+      selector:
+        number: { min: 1400000000, max: 4000000000, mode: box }
+    source:
+      default: smart-meter
+      selector:
+        select: { options: [smart-meter, sensors, groups] }
+    resolution:
+      default: 3
+      selector:
+        number: { min: 1, max: 3 }

@@ -17,5 +17,29 @@
         "name": "eMS Home Neustart"
       }
     }
+  },
+  "services": {
+    "read_energy": {
+      "name": "Energiedaten lesen",
+      "description": "Liest die im eMS Home gespeicherten Zählerstände.",
+      "fields": {
+        "start": {
+          "name": "Von",
+          "description": "Unix-Zeit"
+        },
+        "end": {
+          "name": "Bis",
+          "description": "Unix-Zeit"
+        },
+        "source": {
+          "name": "Quelle",
+          "description": "smart-meter, sensors oder groups"
+        },
+        "resolution": {
+          "name": "Auflösung",
+          "description": "1 = Minute, 2 = 15 Minuten, 3 = Tag"
+        }
+      }
+    }
   }
 }
